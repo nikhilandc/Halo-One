@@ -12,6 +12,8 @@
   <img alt="Framer Motion" src="https://img.shields.io/badge/Framer_Motion-11-141a2e?style=flat-square" />
 </p>
 
+Live: [https://halo-one-sandy.vercel.app/](https://halo-one-sandy.vercel.app/)
+
 ---
 
 ## What this is
