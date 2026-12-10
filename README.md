@@ -67,7 +67,3 @@ GSAP never touches Three.js directly. It animates a plain object in `stage.js` (
 - Change the finishes in `src/stage.js`.
 - Change the scroll choreography in the timeline inside `src/Home.jsx`.
 - Swap `build()` in `src/Scene.jsx` for a `GLTFLoader` call if you have a real model. Compress it with Draco and keep it under a few hundred KB.
-
-## Notes
-
-This is a portfolio piece. The brand, product and copy are made up.
